@@ -1,5 +1,4 @@
-```markdown
-# Gök Taşı 2
+ Gök Taşı 2
 
 Gök Taşı 2; Godot ile geliştirilmiş, uzayda kaynak toplama, üretim, envanter yönetimi ve tedarik zinciri mekaniklerini bir araya getiren bir 2D oyundur. Oyuncu gemisini geliştirir, meteor ve gezegenlerden kaynak çıkarır, ürünleri işleyip satabilir ve yeni ekipmanlara ulaşabilir.
 
@@ -149,4 +148,3 @@ Fonksiyon `title`, `value` ve isteğe bağlı `color` parametreleri alır. Metin
 ## Katkıda Bulunma
 
 Hata düzeltmeleri ve yeni özellik önerileri için önce bir issue açın. Pull request gönderirken değişikliğin kapsamını, test adımlarını ve kullanıcıya yönelik farkı kısa ve anlaşılır biçimde açıklayın.
-```
